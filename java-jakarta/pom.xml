@@ -19,8 +19,8 @@
       java-oauth-server pom.xml so that the "Sync java-jakarta Authlete versions"
       workflow can keep them in step with the upstream reference server.
     -->
-    <authlete.java.common.version>4.45</authlete.java.common.version>
-    <authlete.java.jakarta.version>2.96</authlete.java.jakarta.version>
+    <authlete.java.common.version>4.55</authlete.java.common.version>
+    <authlete.java.jakarta.version>2.97</authlete.java.jakarta.version>
     <authlete.cbor.version>1.21</authlete.cbor.version>
     <jakarta.servlet-api.version>6.0.0</jakarta.servlet-api.version>
     <jersey.version>3.1.11</jersey.version>
